@@ -1,0 +1,10 @@
+name: ara3699
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maps, Territories & Orientation Hub — searchable catalog of the 99 ARA 36xx maps and orientation agents with live links (ARA 3699, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3699:
+    main: src/main.cr
